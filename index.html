@@ -1,0 +1,727 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Atlas Coaching — Coach Sportif Certifié Paris | Programme Sur Mesure</title>
+<meta name="description" content="Coach sportif certifié STAPS à Paris. Perdez du poids, gagnez du muscle en 90 jours avec un programme personnalisé. +340 clients transformés. Bilan gratuit offert.">
+<meta name="keywords" content="coach sportif Paris, coaching fitness Paris, perte de poids Paris, prise de masse, programme personnalisé, coach certifié STAPS">
+<meta name="robots" content="index, follow">
+<meta name="author" content="Marcus — Atlas Coaching">
+<link rel="canonical" href="https://atlascoaching.fr">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://atlascoaching.fr">
+<meta property="og:title" content="Atlas Coaching — Coach Sportif Certifié Paris">
+<meta property="og:description" content="Transformez votre corps en 90 jours. Programme sur mesure nutrition + entraînement. +340 clients. Bilan gratuit.">
+<meta property="og:image" content="https://atlascoaching.fr/og-image.jpg">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="Atlas Coaching">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Atlas Coaching — Coach Sportif Paris">
+<meta name="twitter:description" content="Transformez votre corps en 90 jours. Bilan gratuit offert.">
+<meta name="twitter:image" content="https://atlascoaching.fr/og-image.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+/* ─── RESET ─────────────────────────────── */
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;overflow-x:hidden}
+body{font-family:'Inter',sans-serif;background:#fff;color:#0D0D0D;overflow-x:hidden;cursor:none;-webkit-font-smoothing:antialiased}
+a{text-decoration:none}
+img{display:block;max-width:100%}
+.skip{position:absolute;top:-100px;left:16px;background:#F4612E;color:#fff;padding:8px 16px;border-radius:6px;z-index:9999;font-size:13px;font-weight:600;transition:top .2s}
+.skip:focus{top:16px}
+
+/* ─── TOKENS ─────────────────────────────── */
+:root{
+  --o:#F4612E;--od:#D94E20;
+  --black:#0D0D0D;--dark:#111;--dark2:#1A1A1A;
+  --g1:#888;--g2:#AAA;--g3:#DDD;
+  --light:#F7F7F7;--white:#FFF;
+  --border:#E8E8E8;
+  --f:'Inter',sans-serif;
+}
+
+/* ─── CURSOR ─────────────────────────────── */
+.cur{position:fixed;width:8px;height:8px;background:var(--o);border-radius:50%;pointer-events:none;z-index:99999;transform:translate(-50%,-50%);transition:width .15s,height .15s;mix-blend-mode:normal}
+.cur.h{width:14px;height:14px}
+@media(pointer:coarse){.cur{display:none}body{cursor:auto}}
+
+/* ─── NAV ─────────────────────────────── */
+nav{
+  position:fixed;top:0;left:0;right:0;z-index:9000;
+  height:64px;display:flex;align-items:center;justify-content:space-between;
+  padding:0 48px;
+  background:rgba(13,13,13,.94);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+  border-bottom:1px solid rgba(255,255,255,.06);
+  transition:background .3s;
+  will-change:transform;transform:translateZ(0);
+}
+nav.light{background:rgba(255,255,255,.96);border-bottom:1px solid var(--border)}
+.n-logo{display:flex;align-items:center;gap:8px}
+.n-logo-icon{width:28px;height:28px;background:var(--o);border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:900;color:#fff}
+.n-logo-text{font-size:16px;font-weight:700;color:#fff;transition:color .2s}
+nav.light .n-logo-text{color:var(--black)}
+.n-links{display:flex;align-items:center;gap:4px;list-style:none}
+.n-links a{font-size:13px;font-weight:500;color:rgba(255,255,255,.6);padding:6px 12px;border-radius:6px;transition:color .2s,background .2s}
+.n-links a:hover{color:#fff;background:rgba(255,255,255,.08)}
+nav.light .n-links a{color:var(--g1)}
+nav.light .n-links a:hover{color:var(--black);background:var(--light)}
+.n-right{display:flex;align-items:center;gap:12px}
+.n-cta{font-size:13px;font-weight:600;background:var(--o);color:#fff;padding:8px 18px;border-radius:100px;transition:background .2s,transform .15s}
+.n-cta:hover{background:var(--od);transform:scale(1.03)}
+.n-burger{display:none;flex-direction:column;gap:5px;background:none;border:none;cursor:pointer;padding:4px}
+.n-burger span{display:block;width:20px;height:1.5px;background:#fff;border-radius:2px;transition:all .3s}
+nav.light .n-burger span{background:var(--black)}
+.n-burger.open span:nth-child(1){transform:translateY(6.5px) rotate(45deg)}
+.n-burger.open span:nth-child(2){opacity:0}
+.n-burger.open span:nth-child(3){transform:translateY(-6.5px) rotate(-45deg)}
+
+/* Drawer */
+.drawer{position:fixed;inset:0;background:var(--black);z-index:8990;transform:translateX(100%);transition:transform .45s cubic-bezier(.23,1,.32,1);display:flex;flex-direction:column;padding:80px 32px 40px}
+.drawer.open{transform:translateX(0)}
+.drawer-links{display:flex;flex-direction:column;flex:1}
+.drawer-links a{font-size:32px;font-weight:800;color:rgba(255,255,255,.2);padding:10px 0;border-bottom:1px solid rgba(255,255,255,.06);transition:color .2s;letter-spacing:-.02em}
+.drawer-links a:hover{color:#fff}
+.drawer-social{display:flex;gap:10px;margin-top:32px;padding-top:24px;border-top:1px solid rgba(255,255,255,.07)}
+.drawer-social a{width:40px;height:40px;border-radius:8px;border:1px solid rgba(255,255,255,.1);display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,.35);transition:all .2s}
+.drawer-social a:hover{border-color:var(--o);color:var(--o)}
+.drawer-social svg{width:16px;height:16px;fill:currentColor}
+
+/* ─── BTN ─────────────────────────────── */
+.btn-o{display:inline-flex;align-items:center;justify-content:center;font-size:13px;font-weight:700;background:var(--o);color:#fff;padding:12px 22px;border-radius:100px;transition:background .2s,transform .15s}
+.btn-o:hover{background:var(--od);transform:translateY(-1px)}
+.btn-dark{display:inline-flex;align-items:center;justify-content:center;font-size:13px;font-weight:700;background:var(--black);color:#fff;padding:12px 22px;border-radius:100px;transition:background .2s}
+.btn-dark:hover{background:#222}
+
+/* ─── HERO ─────────────────────────────── */
+.hero{position:relative;min-height:100vh;display:grid;grid-template-columns:1fr 1fr;overflow:hidden;padding-top:64px}
+.hero-l{
+  background:var(--dark);
+  padding:80px 48px 80px 56px;
+  display:flex;flex-direction:column;justify-content:center;
+  position:relative;z-index:2;overflow:hidden;
+}
+/* Halo */
+.hero-l::before{
+  content:'';position:absolute;width:500px;height:500px;border-radius:50%;
+  background:radial-gradient(circle,rgba(244,97,46,.2) 0%,transparent 70%);
+  filter:blur(70px);bottom:-100px;left:-80px;pointer-events:none;z-index:0;
+}
+.hero-l>*{position:relative;z-index:1}
+.h-badge{
+  display:inline-flex;align-items:center;
+  background:transparent;border:1px solid rgba(244,97,46,.4);
+  color:rgba(244,97,46,.8);font-size:11px;font-weight:600;letter-spacing:.08em;
+  padding:5px 14px;border-radius:100px;margin-bottom:24px;width:fit-content;
+}
+.h-mini{
+  display:flex;align-items:center;gap:12px;
+  background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.08);
+  border-radius:12px;padding:10px 14px;margin-bottom:32px;width:fit-content;
+}
+.h-avs{display:flex}
+.h-avs span{width:24px;height:24px;border-radius:50%;background:var(--o);border:2px solid var(--dark);margin-left:-6px;font-size:10px;font-weight:700;color:#fff;display:flex;align-items:center;justify-content:center}
+.h-avs span:first-child{margin-left:0}
+.h-mini-t{font-size:11px;color:rgba(255,255,255,.6);line-height:1.4}
+.h-mini-t strong{color:#fff;display:block;font-size:12px}
+.h-h1{font-size:clamp(32px,3.8vw,52px);font-weight:800;line-height:1.08;letter-spacing:-.025em;color:#fff;margin-bottom:40px}
+.hero-r{position:relative;overflow:hidden}
+.hero-r-bg{
+  position:absolute;inset:0;
+  background:linear-gradient(180deg,#2a2a2a 0%,#1a1a1a 100%);
+  display:flex;align-items:center;justify-content:center;
+}
+.hero-r-bg::after{content:'PHOTO COACH';font-size:11px;font-weight:600;letter-spacing:.2em;color:rgba(255,255,255,.07)}
+
+/* ─── STATS ─────────────────────────────── */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);background:#fff;border-bottom:1px solid var(--border)}
+.stat{padding:36px 32px;border-right:1px solid var(--border)}
+.stat:last-child{border-right:none}
+.stat-v{font-size:36px;font-weight:800;letter-spacing:-.03em;color:var(--black);line-height:1;margin-bottom:6px}
+.stat-v em{color:var(--o);font-style:normal}
+.stat-l{font-size:12px;font-weight:500;color:var(--g1)}
+
+/* ─── TESTIMONIAL CAROUSEL ─────────────────────────────── */
+.tc-section{background:#fff;padding:72px 0;border-bottom:1px solid var(--border);overflow:hidden;position:relative}
+.tc-section::before,.tc-section::after{content:'';position:absolute;top:0;bottom:0;width:120px;z-index:2;pointer-events:none}
+.tc-section::before{left:0;background:linear-gradient(90deg,#fff 30%,transparent)}
+.tc-section::after{right:0;background:linear-gradient(-90deg,#fff 30%,transparent)}
+.tc-header{text-align:center;padding:0 56px 40px}
+.tc-eyebrow{font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--o);margin-bottom:10px}
+.tc-title{font-size:clamp(22px,2.5vw,30px);font-weight:800;letter-spacing:-.02em;color:var(--black)}
+.tc-wrap{display:flex;flex-direction:column;gap:14px}
+.tc-track{display:flex;gap:14px;width:max-content;animation:tc-scroll 32s linear infinite}
+.tc-track:nth-child(2){animation-direction:reverse;animation-duration:28s}
+.tc-track:hover{animation-play-state:paused}
+@keyframes tc-scroll{to{transform:translateX(-50%)}}
+.tc-card{background:var(--light);border:1px solid var(--border);border-radius:16px;padding:22px 26px;min-width:300px;max-width:340px;flex-shrink:0;transition:box-shadow .2s}
+.tc-card:hover{box-shadow:0 8px 32px rgba(0,0,0,.07)}
+.tc-stars{color:var(--o);font-size:12px;letter-spacing:1.5px;margin-bottom:10px}
+.tc-text{font-size:14px;font-style:italic;font-weight:400;line-height:1.7;color:var(--black);margin-bottom:16px}
+.tc-author{display:flex;align-items:center;gap:10px}
+.tc-av{width:32px;height:32px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;color:#fff;flex-shrink:0}
+.tc-av.o{background:linear-gradient(135deg,var(--o),#ff8c42)}
+.tc-av.g{background:linear-gradient(135deg,#1a6e1a,#28a028)}
+.tc-av.b{background:linear-gradient(135deg,#1a4ae4,#3d6fff)}
+.tc-av.p{background:linear-gradient(135deg,#7a1ae4,#aa4fff)}
+.tc-name{font-size:13px;font-weight:700;color:var(--black)}
+.tc-meta{font-size:11px;color:var(--g1);margin-top:1px}
+
+
+
+/* ─── ABOUT ─────────────────────────────── */
+.about-s{display:grid;grid-template-columns:1fr 1fr;border-bottom:1px solid var(--border)}
+.about-photo{position:relative;overflow:hidden;min-height:560px;background:var(--dark)}
+.about-photo-bg{position:absolute;inset:0;background:linear-gradient(160deg,#1a1a2a 0%,#2a2020 100%);display:flex;align-items:center;justify-content:center}
+.about-photo-bg::after{content:'PHOTO COACH';font-size:10px;font-weight:600;letter-spacing:.2em;color:rgba(255,255,255,.07)}
+.about-c{padding:72px 56px}
+.about-ey{font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--o);margin-bottom:16px}
+.about-h2{font-size:clamp(28px,3vw,40px);font-weight:800;letter-spacing:-.025em;line-height:1.1;color:var(--black);margin-bottom:24px}
+.about-p{font-size:15px;font-weight:400;line-height:1.7;color:var(--g1);margin-bottom:32px}
+.philo-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.philo{
+  display:flex;flex-direction:column;gap:10px;
+  padding:20px;background:#fff;
+  border-radius:16px;border:1px solid var(--border);
+  position:relative;overflow:hidden;
+  transition:border-color .25s,transform .25s,box-shadow .25s;
+}
+.philo::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,var(--o),transparent);opacity:0;transition:opacity .25s}
+.philo:hover{border-color:rgba(244,97,46,.25);transform:translateY(-3px);box-shadow:0 12px 40px rgba(0,0,0,.06)}
+.philo:hover::before{opacity:1}
+.philo-icon{width:44px;height:44px;background:rgba(244,97,46,.08);border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:20px}
+.philo-title{font-size:14px;font-weight:700;color:var(--black);letter-spacing:-.01em}
+.philo-desc{font-size:13px;color:var(--g1);line-height:1.55}
+
+/* ─── LOGOS BAND ─────────────────────────────── */
+.logos-s{background:#fff;padding:24px 0;border-bottom:1px solid var(--border);overflow:hidden;position:relative}
+.logos-s::before,.logos-s::after{content:'';position:absolute;top:0;bottom:0;width:80px;z-index:2;pointer-events:none}
+.logos-s::before{left:0;background:linear-gradient(90deg,#fff,transparent)}
+.logos-s::after{right:0;background:linear-gradient(-90deg,#fff,transparent)}
+.logos-track{display:flex;animation:logos-scroll 22s linear infinite;width:max-content}
+@keyframes logos-scroll{to{transform:translateX(-50%)}}
+.logo-item{padding:0 36px;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--g3);white-space:nowrap}
+
+/* ─── ROUTE ─────────────────────────────── */
+.route-s{display:grid;grid-template-columns:1fr 1fr;border-bottom:1px solid var(--border)}
+.route-l{padding:72px 56px;border-right:1px solid var(--border)}
+.route-ey{font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--o);margin-bottom:16px}
+.route-h2{font-size:clamp(28px,3vw,38px);font-weight:800;letter-spacing:-.025em;line-height:1.1;color:var(--black);margin-bottom:24px}
+.route-img{border-radius:16px;overflow:hidden;aspect-ratio:4/5;background:var(--dark);margin-top:40px;display:flex;align-items:center;justify-content:center;max-width:300px}
+.route-img::after{content:'PHOTO';font-size:10px;font-weight:600;letter-spacing:.2em;color:rgba(255,255,255,.08)}
+.route-r{padding:72px 56px}
+.steps{display:flex;flex-direction:column}
+.step{padding:24px 0;border-bottom:1px solid var(--border)}
+.step:first-child{padding-top:0}
+.step:last-child{border-bottom:none}
+.step-n{font-size:11px;font-weight:700;letter-spacing:.1em;color:var(--o);margin-bottom:6px}
+.step-title{font-size:16px;font-weight:700;color:var(--black);margin-bottom:6px}
+.step-desc{font-size:14px;font-weight:400;line-height:1.6;color:var(--g1)}
+
+/* ─── RESULTS / AVANT-APRÈS ─────────────────────────────── */
+.results-s{background:#fff;padding:80px 56px;border-bottom:1px solid var(--border)}
+.results-ey{font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--o);margin-bottom:12px}
+.results-h2{font-size:clamp(28px,3vw,40px);font-weight:800;letter-spacing:-.025em;line-height:1.1;color:var(--black);margin-bottom:8px}
+.results-sub{font-size:15px;color:var(--g1);max-width:520px;line-height:1.6;margin-bottom:48px}
+.ba-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.ba-card{border-radius:16px;overflow:hidden;position:relative;height:500px;background:var(--dark);border:1px solid var(--border);cursor:pointer;transition:box-shadow .2s,transform .2s}
+.ba-card:hover{box-shadow:0 12px 40px rgba(0,0,0,.1);transform:translateY(-2px)}
+.ba-inner{position:absolute;inset:0;display:grid;grid-template-columns:1fr 1fr;gap:2px}
+.ba-half{position:relative;overflow:hidden}
+.ba-ph{position:absolute;inset:0;transition:transform .5s cubic-bezier(.23,1,.32,1)}
+.ba-card:hover .ba-ph{transform:scale(1.04)}
+.ba-ph::after{content:'PHOTO';position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);font-size:9px;font-weight:700;letter-spacing:.2em;color:rgba(255,255,255,.1)}
+.ph-b1{background:linear-gradient(180deg,#252525,#333)}
+.ph-a1{background:linear-gradient(180deg,#3d1500,#b84010)}
+.ph-b2{background:linear-gradient(180deg,#1e1e1e,#2a2a2a)}
+.ph-a2{background:linear-gradient(180deg,#1a3000,#2d6010)}
+.ph-b3{background:linear-gradient(180deg,#222,#303030)}
+.ph-a3{background:linear-gradient(180deg,#1a0030,#4010a0)}
+.ph-b4{background:linear-gradient(180deg,#201a18,#302828)}
+.ph-a4{background:linear-gradient(180deg,#302000,#804800)}
+.ba-info{position:absolute;bottom:0;left:0;right:0;z-index:3;background:linear-gradient(0deg,rgba(0,0,0,.9) 0%,transparent 100%);padding:48px 16px 16px}
+.ba-name{font-size:14px;font-weight:700;color:#fff;margin-bottom:3px}
+.ba-res{font-size:12px;color:rgba(255,255,255,.5)}
+.ba-res em{color:var(--o);font-style:normal;font-weight:600}
+
+
+
+/* ─── CTA ─────────────────────────────── */
+.cta-s{
+  background:var(--black);
+  padding:112px 56px;
+  text-align:center;
+  position:relative;overflow:hidden;
+}
+.cta-grid{position:absolute;inset:0;pointer-events:none;background-image:linear-gradient(rgba(255,255,255,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.025) 1px,transparent 1px);background-size:48px 48px}
+.cta-halo{position:absolute;width:600px;height:600px;border-radius:50%;background:radial-gradient(circle,rgba(244,97,46,.15) 0%,transparent 70%);filter:blur(80px);top:50%;left:50%;transform:translate(-50%,-50%);pointer-events:none}
+.cta-inner{position:relative;z-index:2;max-width:640px;margin:0 auto}
+.cta-ey{font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--o);margin-bottom:20px}
+.cta-h2{font-size:clamp(36px,5vw,68px);font-weight:800;letter-spacing:-.035em;line-height:.92;color:#fff;margin-bottom:40px}
+.btn-cta{
+  display:inline-flex;align-items:center;justify-content:center;
+  font-size:14px;font-weight:700;
+  background:var(--o);color:#fff;
+  padding:16px 44px;border-radius:100px;
+  transition:background .2s,transform .2s;
+  box-shadow:0 8px 32px rgba(244,97,46,.35);
+}
+.btn-cta:hover{background:var(--od);transform:translateY(-2px)}
+
+/* ─── FOOTER ─────────────────────────────── */
+footer{background:var(--black);padding:48px 56px 28px;border-top:1px solid rgba(255,255,255,.06)}
+.f-row{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:20px;padding-bottom:24px;border-bottom:1px solid rgba(255,255,255,.06)}
+.f-logo{display:flex;align-items:center;gap:8px}
+.f-logo-i{width:28px;height:28px;background:var(--o);border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:900;color:#fff}
+.f-logo-t{font-size:15px;font-weight:700;color:#fff}
+.f-desc{font-size:13px;color:rgba(255,255,255,.3);line-height:1.6;margin-top:10px;max-width:260px}
+.f-social{display:flex;gap:8px;margin-top:16px}
+.f-soc{width:32px;height:32px;border-radius:6px;border:1px solid rgba(255,255,255,.1);display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,.3);transition:all .2s}
+.f-soc:hover{border-color:var(--o);color:var(--o)}
+.f-soc svg{width:14px;height:14px;fill:currentColor}
+.f-nav{display:flex;gap:8px;list-style:none;flex-wrap:wrap}
+.f-nav a{font-size:13px;color:rgba(255,255,255,.35);transition:color .2s;padding:4px 8px}
+.f-nav a:hover{color:#fff}
+.f-copy{padding-top:20px;font-size:12px;color:rgba(255,255,255,.2);text-align:center}
+
+/* ─── REVEAL ─────────────────────────────── */
+[data-r]{opacity:0;transform:translateY(24px);transition:opacity .75s cubic-bezier(.16,1,.3,1),transform .75s cubic-bezier(.16,1,.3,1)}
+[data-r].vis{opacity:1;transform:none}
+[data-r=left]{opacity:0;transform:translateX(-28px);transition:opacity .75s cubic-bezier(.16,1,.3,1),transform .75s cubic-bezier(.16,1,.3,1)}
+[data-r=left].vis{opacity:1;transform:none}
+[data-r=right]{opacity:0;transform:translateX(28px);transition:opacity .75s cubic-bezier(.16,1,.3,1),transform .75s cubic-bezier(.16,1,.3,1)}
+[data-r=right].vis{opacity:1;transform:none}
+[data-r=scale]{opacity:0;transform:scale(.95);transition:opacity .75s cubic-bezier(.16,1,.3,1),transform .75s cubic-bezier(.16,1,.3,1)}
+[data-r=scale].vis{opacity:1;transform:none}
+[data-d="1"]{transition-delay:.1s}[data-d="2"]{transition-delay:.2s}[data-d="3"]{transition-delay:.3s}
+
+/* ─── RESPONSIVE ─────────────────────────────── */
+@media(max-width:1024px){
+  nav{padding:0 24px}
+  .n-links,.n-cta{display:none}
+  .n-burger{display:flex}
+  .hero{grid-template-columns:1fr;min-height:auto;padding-top:0}
+  .hero-l{min-height:100svh;padding:80px 32px 56px;align-items:center;text-align:center}
+  .hero-l::after{display:none}
+  .h-badge,.h-mini{margin-left:auto;margin-right:auto}
+  .h-mini{display:none}
+  .hero-r{height:55vw;min-height:280px}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .stat:nth-child(2){border-right:none}
+  .about-s{grid-template-columns:1fr}
+  .about-photo{min-height:50vw}
+  .philo-grid{grid-template-columns:repeat(3,1fr)}
+  .route-s{grid-template-columns:1fr}
+  .route-l{border-right:none;border-bottom:1px solid var(--border)}
+  .route-img{max-width:100%;width:100%;aspect-ratio:16/9;height:auto;border-radius:0;margin:0}
+  .ba-grid{display:flex;flex-direction:column}
+  .ba-card{height:400px;width:100%}
+  .cta-s{padding:80px 32px}
+  footer{padding:40px 32px 24px}
+}
+@media(max-width:640px){
+  nav{padding:0 16px;height:56px}
+  .hero-l{padding:72px 20px 48px}
+  .stat{padding:24px 16px}
+  .stat-v{font-size:28px}
+  .about-c,.route-l,.route-r,.cta-s{padding:48px 20px}
+  .results-s{padding:56px 20px}
+  .ba-card{height:320px}
+  .philo-grid{grid-template-columns:1fr}
+  .route-img{width:100%;aspect-ratio:4/3;border-radius:0;margin:0}
+  footer{padding:36px 20px 20px}
+  .f-row{flex-direction:column;align-items:flex-start}
+  .f-nav{display:none}
+}
+
+/* ── STICKY MOBILE CTA ── */
+.sticky-cta{
+  display:none;
+  position:fixed;bottom:0;left:0;right:0;z-index:8000;
+  background:#fff;border-top:1px solid var(--border);
+  padding:12px 20px;
+  gap:12px;align-items:center;justify-content:space-between;
+  box-shadow:0 -4px 24px rgba(0,0,0,.08);
+}
+.sticky-cta-text{font-size:12px;color:var(--g1);line-height:1.3}
+.sticky-cta-text strong{display:block;font-size:14px;font-weight:700;color:var(--black)}
+.sticky-cta a{flex-shrink:0;font-size:13px;font-weight:700;background:var(--o);color:#fff;padding:12px 20px;border-radius:100px;white-space:nowrap;transition:background .2s}
+.sticky-cta a:hover{background:var(--od)}
+@media(max-width:768px){.sticky-cta{display:flex}}
+</style>
+
+<!-- Schema.org structured data -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "LocalBusiness",
+      "@id": "https://atlascoaching.fr",
+      "name": "Atlas Coaching",
+      "description": "Coach sportif certifié STAPS à Paris. Programme personnalisé entraînement et nutrition. Résultats en 90 jours.",
+      "url": "https://atlascoaching.fr",
+      "telephone": "+33-X-XX-XX-XX-XX",
+      "email": "contact@atlascoaching.fr",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Paris",
+        "addressCountry": "FR"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 48.8566,
+        "longitude": 2.3522
+      },
+      "priceRange": "€€",
+      "openingHours": "Mo-Su 07:00-21:00",
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.97",
+        "reviewCount": "340",
+        "bestRating": "5"
+      },
+      "sameAs": [
+        "https://www.instagram.com/atlascoaching",
+        "https://www.tiktok.com/@atlascoaching",
+        "https://www.youtube.com/@atlascoaching"
+      ]
+    },
+    {
+      "@type": "Person",
+      "name": "Marcus",
+      "jobTitle": "Coach Sportif Certifié STAPS",
+      "worksFor": {
+        "@type": "LocalBusiness",
+        "name": "Atlas Coaching"
+      },
+      "description": "Coach certifié STAPS, ex-athlète de haut niveau. Spécialisé en transformation corporelle.",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Paris",
+        "addressCountry": "FR"
+      }
+    },
+    {
+      "@type": "Service",
+      "name": "Coaching Sportif Personnalisé",
+      "provider": {"@id": "https://atlascoaching.fr"},
+      "description": "Programme d'entraînement et nutrition 100% sur mesure. Suivi hebdomadaire. Résultats garantis en 90 jours.",
+      "areaServed": {"@type": "City", "name": "Paris"},
+      "offers": {
+        "@type": "Offer",
+        "description": "Bilan gratuit de 30 minutes",
+        "price": "0",
+        "priceCurrency": "EUR"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Combien de temps pour voir des résultats ?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Nos clients voient des résultats mesurables dès les 4 premières semaines. La transformation complète se réalise en 90 jours avec un suivi rigoureux."}
+        },
+        {
+          "@type": "Question",
+          "name": "Le coaching fonctionne-t-il à distance ?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Oui, plus de 60% de nos clients sont accompagnés en remote. Les résultats sont identiques avec les bons outils de suivi."}
+        },
+        {
+          "@type": "Question",
+          "name": "Quel est le tarif d'un coaching avec Atlas ?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Nous proposons un bilan gratuit de 30 minutes. Les programmes démarrent ensuite selon vos objectifs et votre niveau. Contactez-nous pour un devis personnalisé."}
+        }
+      ]
+    }
+  ]
+}
+
+// STICKY CTA — show after scrolling past hero
+const stickyCTA = document.getElementById('sticky-cta');
+if (stickyCTA) {
+  new IntersectionObserver(e => {
+    stickyCTA.style.display = e[0].isIntersecting ? 'none' : '';
+  }, {threshold: 0}).observe(document.querySelector('.hero'));
+}
+</script>
+</head>
+<body>
+<a href="#main" class="skip">Aller au contenu</a>
+<div class="cur" id="cur"></div>
+
+<!-- NAV -->
+<nav id="nav">
+  <a class="n-logo" href="#">
+    <div class="n-logo-icon">A</div>
+    <span class="n-logo-text">Atlas</span>
+  </a>
+  <ul class="n-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#process">Process</a></li>
+    <li><a href="#results">Results</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <div class="n-right">
+    <a href="#contact" class="n-cta">Book a call</a>
+    <button class="n-burger" id="burger" aria-label="Menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- DRAWER -->
+<div class="drawer" id="drawer" aria-hidden="true">
+  <div class="drawer-links">
+    <a href="#about" class="dl">About</a>
+    <a href="#process" class="dl">Process</a>
+    <a href="#results" class="dl">Results</a>
+    <a href="#contact" class="dl">Contact</a>
+  </div>
+  <div class="drawer-social">
+    <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg></a>
+    <a href="#" aria-label="TikTok"><svg viewBox="0 0 24 24"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a>
+    <a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24"><path d="M23.499 6.203a3.008 3.008 0 00-2.089-2.089c-1.87-.501-9.4-.501-9.4-.501s-7.509-.01-9.399.501A3.008 3.008 0 00.5 6.203a31.43 31.43 0 00-.5 5.8 31.43 31.43 0 00.501 5.8 3.008 3.008 0 002.088 2.088c1.868.502 9.4.502 9.4.502s7.509 0 9.399-.502a3.008 3.008 0 002.089-2.088 31.43 31.43 0 00.5-5.8 31.43 31.43 0 00-.478-5.8zM9.601 15.601V8.4l6.198 3.6z"/></svg></a>
+  </div>
+</div>
+
+<main id="main">
+
+<!-- HERO -->
+<section class="hero" id="hero">
+  <div class="hero-l">
+    <div class="h-badge">+340 clients transformés</div>
+    <div class="h-mini">
+      <div class="h-avs"><span>S</span><span>L</span><span>K</span></div>
+      <div class="h-mini-t"><strong>+340 clients transformés</strong>Rejoins la communauté Atlas</div>
+    </div>
+    <h1 class="h-h1">Coach sportif<br>Paris — résultats<br><span style="color:var(--o)">en 90 jours.</span></h1>
+    <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap">
+      <a href="#contact" class="btn-o">Bilan gratuit</a>
+    </div>
+  </div>
+  <div class="hero-r" role="img" aria-label="Marcus, coach sportif certifié STAPS à Paris">
+    <div class="hero-r-bg"></div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section class="stats" aria-label="Chiffres clés">
+  <div class="stat" data-r>
+    <div class="stat-v"><span class="cnt" data-t="340">0</span><em>+</em></div>
+    <div class="stat-l">Clients accompagnés</div>
+  </div>
+  <div class="stat" data-r data-d="1">
+    <div class="stat-v"><span class="cnt" data-t="96">0</span><em>%</em></div>
+    <div class="stat-l">Satisfaction clients</div>
+  </div>
+  <div class="stat" data-r data-d="2">
+    <div class="stat-v"><span class="cnt" data-t="7">0</span></div>
+    <div class="stat-l">Certifications</div>
+  </div>
+  <div class="stat" data-r data-d="3">
+    <div class="stat-v"><span class="cnt" data-t="5">0</span><em>x</em></div>
+    <div class="stat-l">Progrès moyen 90j</div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about-s" id="about" itemscope itemtype="https://schema.org/Person">
+  <div class="about-photo" data-r="left" role="img" aria-label="Marcus coach sportif en séance d'entraînement"><div class="about-photo-bg"></div></div>
+  <div class="about-c" data-r="right">
+    <div class="about-ey">À propos</div>
+    <h2 class="about-h2" itemprop="name">Bonjour, je suis<br>Marcus — votre coach.</h2>
+    <p class="about-p">Coach certifié STAPS, ex-athlète de haut niveau. 5 ans à affiner une méthode qui transforme vraiment — pas des généralités, des résultats mesurables.</p>
+    <p class="about-p" style="margin-top:-12px;margin-bottom:32px">Mon approche intègre entraînement, nutrition et mental dans un programme cohérent. Résultats garantis en 90 jours.</p>
+    <div class="philo-grid">
+      <div class="philo" data-r="scale"><div class="philo-icon">🔥</div><div class="philo-title">Intensité</div><div class="philo-desc">Chaque séance compte</div></div>
+      <div class="philo" data-r="scale" data-d="1"><div class="philo-icon">🎯</div><div class="philo-title">Précision</div><div class="philo-desc">Programme sur mesure</div></div>
+      <div class="philo" data-r="scale" data-d="2"><div class="philo-icon">💪</div><div class="philo-title">Durabilité</div><div class="philo-desc">Résultats qui tiennent</div></div>
+    </div>
+    <a href="#contact" class="btn-o" style="margin-top:28px;width:fit-content">Découvrir mon coaching</a>
+  </div>
+</section>
+
+<!-- LOGOS -->
+<div class="logos-s" aria-hidden="true">
+  <div class="logos-track">
+    <span class="logo-item">STAPS Certifié</span><span class="logo-item">ACE</span><span class="logo-item">NASM</span><span class="logo-item">Precision Nutrition</span><span class="logo-item">CrossFit L1</span><span class="logo-item">Poliquin PICP</span><span class="logo-item">AFPA</span>
+    <span class="logo-item">STAPS Certifié</span><span class="logo-item">ACE</span><span class="logo-item">NASM</span><span class="logo-item">Precision Nutrition</span><span class="logo-item">CrossFit L1</span><span class="logo-item">Poliquin PICP</span><span class="logo-item">AFPA</span>
+  </div>
+</div>
+
+<!-- ROUTE / PROCESS -->
+<section class="route-s" id="process">
+  <div class="route-l">
+    <div class="route-ey">Notre Process</div>
+    <h2 class="route-h2" data-r>Ta route vers<br>des résultats durables.</h2>
+    <div class="route-img"></div>
+  </div>
+  <div class="route-r">
+    <div class="steps">
+      <div class="step" data-r><div class="step-n">01</div><div class="step-title">Appel découverte</div><div class="step-desc">30 minutes pour comprendre tes objectifs, ton mode de vie et créer les bases de ton programme.</div></div>
+      <div class="step" data-r data-d="1"><div class="step-n">02</div><div class="step-title">Plan de transformation</div><div class="step-desc">Programme entraînement + nutrition 100% personnalisé, adapté à ta réalité quotidienne.</div></div>
+      <div class="step" data-r data-d="2"><div class="step-n">03</div><div class="step-title">Suivi & Coaching actif</div><div class="step-desc">Ajustements hebdomadaires basés sur tes résultats réels. Ton programme évolue avec toi.</div></div>
+      <div class="step" data-r data-d="3"><div class="step-n">04</div><div class="step-title">Intégration durable</div><div class="step-desc">Les habitudes que tu construis restent. Pas un régime, un style de vie.</div></div>
+    </div>
+    <a href="#contact" class="btn-o" style="display:inline-flex;margin-top:32px">Démarrer maintenant</a>
+  </div>
+</section>
+
+<!-- RESULTS / AVANT-APRÈS -->
+<section class="results-s" id="results">
+  <div data-r>
+    <div class="results-ey">Résultats</div>
+    <h2 class="results-h2">Des progrès qui se voient.</h2>
+    <p class="results-sub">+340 clients accompagnés. Des transformations réelles, des vraies personnes, une vraie méthode.</p>
+  </div>
+  <div class="ba-grid">
+    <article class="ba-card" data-r><div class="ba-inner"><div class="ba-half"><div class="ba-ph ph-b1"></div></div><div class="ba-half"><div class="ba-ph ph-a1"></div></div></div><div class="ba-info"><div class="ba-name">Sofiane, 29 ans</div><div class="ba-res"><em>−11 kg</em> de graisse · <em>+4 kg</em> muscle · 90j</div></div></article>
+    <article class="ba-card" data-r data-d="1"><div class="ba-inner"><div class="ba-half"><div class="ba-ph ph-b2"></div></div><div class="ba-half"><div class="ba-ph ph-a2"></div></div></div><div class="ba-info"><div class="ba-name">Léa, 34 ans</div><div class="ba-res"><em>−8 kg</em> · Remusculation · <em>60j</em></div></div></article>
+    <article class="ba-card" data-r data-d="2"><div class="ba-inner"><div class="ba-half"><div class="ba-ph ph-b3"></div></div><div class="ba-half"><div class="ba-ph ph-a3"></div></div></div><div class="ba-info"><div class="ba-name">Karim, 41 ans</div><div class="ba-res"><em>−14 kg</em> · Prise de masse · <em>120j</em></div></div></article>
+    <article class="ba-card" data-r data-d="3"><div class="ba-inner"><div class="ba-half"><div class="ba-ph ph-b4"></div></div><div class="ba-half"><div class="ba-ph ph-a4"></div></div></div><div class="ba-info"><div class="ba-name">Inès, 26 ans</div><div class="ba-res">Recomposition · <em>−6 kg gras</em> · <em>+3 kg</em></div></div></article>
+  </div>
+</section>
+
+<!-- TESTIMONIAL CAROUSEL -->
+<section class="tc-section" aria-label="Témoignages clients Atlas Coaching Paris">
+  <div class="tc-header" data-r>
+    <div class="tc-eyebrow">Témoignages</div>
+    <div class="tc-title">Ils ont fait confiance à Atlas</div>
+  </div>
+  <div class="tc-wrap">
+    <div class="tc-track" aria-hidden="true">
+      <div class="tc-card"><div class="tc-stars">★★★★★</div><p class="tc-text">"En 3 mois j'ai perdu 11 kilos. Le seul coach qui m'a donné un vrai plan structuré."</p><div class="tc-author"><div class="tc-av o">S</div><div><div class="tc-name">Sofiane M.</div><div class="tc-meta">−11 kg · Paris 11e</div></div></div></div>
+      <div class="tc-card"><div class="tc-stars">★★★★★</div><p class="tc-text">"J'avais essayé 3 coachs avant Marcus. Résultats en 60 jours, incroyable."</p><div class="tc-author"><div class="tc-av g">L</div><div><div class="tc-name">Léa D.</div><div class="tc-meta">−8 kg · Lyon</div></div></div></div>
+      <div class="tc-card"><div class="tc-stars">★★★★★</div><p class="tc-text">"Programme adapté à mes contraintes. Je n'aurais pas cru possible en 90 jours."</p><div class="tc-author"><div class="tc-av b">K</div><div><div class="tc-name">Karim B.</div><div class="tc-meta">−14 kg · Bordeaux</div></div></div></div>
+      <div class="tc-card"><div class="tc-stars">★★★★★</div><p class="tc-text">"Marcus comprend vraiment ce dont on a besoin. Autant coach que psychologue."</p><div class="tc-author"><div class="tc-av p">I</div><div><div class="tc-name">Inès R.</div><div class="tc-meta">Recompo · Paris 8e</div></div></div></div>
+      <div class="tc-card"><div class="tc-stars">★★★★★</div><p class="tc-text">"Deux enfants plus tard, je me sens plus forte que jamais. Merci Marcus."</p><div class="tc-author"><div class="tc-av o">S</div><div><div class="tc-name">Sara C.</div><div class="tc-meta">−9 kg · Paris 11e</div></div></div></div>
+      <div class="tc-card"><div class="tc-stars">★★★★★</div><p class="tc-text">"La nutrition était le point manquant. Il a tout changé avec un plan simple."</p><div class="tc-author"><div class="tc-av g">T</div><div><div class="tc-name">Thomas P.</div><div class="tc-meta">+6 kg muscle · Nantes</div></div></div></div>
+      <div class="tc-card"><div class="tc-stars">★★★★★</div><p class="tc-text">"En 3 mois j'ai perdu 11 kilos. Le seul coach qui m'a donné un vrai plan structuré."</p><div class="tc-author"><div class="tc-av o">S</div><div><div class="tc-name">Sofiane M.</div><div class="tc-meta">−11 kg · Paris 11e</div></div></div></div>
+      <div class="tc-card"><div class="tc-stars">★★★★★</div><p class="tc-text">"J'avais essayé 3 coachs avant Marcus. Résultats en 60 jours, incroyable."</p><div class="tc-author"><div class="tc-av g">L</div><div><div class="tc-name">Léa D.</div><div class="tc-meta">−8 kg · Lyon</div></div></div></div>
+      <div class="tc-card"><div class="tc-stars">★★★★★</div><p class="tc-text">"Programme adapté à mes contraintes. Je n'aurais pas cru possible en 90 jours."</p><div class="tc-author"><div class="tc-av b">K</div><div><div class="tc-name">Karim B.</div><div class="tc-meta">−14 kg · Bordeaux</div></div></div></div>
+      <div class="tc-card"><div class="tc-stars">★★★★★</div><p class="tc-text">"Marcus comprend vraiment ce dont on a besoin. Autant coach que psychologue."</p><div class="tc-author"><div class="tc-av p">I</div><div><div class="tc-name">Inès R.</div><div class="tc-meta">Recompo · Paris 8e</div></div></div></div>
+      <div class="tc-card"><div class="tc-stars">★★★★★</div><p class="tc-text">"Deux enfants plus tard, je me sens plus forte que jamais. Merci Marcus."</p><div class="tc-author"><div class="tc-av o">S</div><div><div class="tc-name">Sara C.</div><div class="tc-meta">−9 kg · Paris 11e</div></div></div></div>
+      <div class="tc-card"><div class="tc-stars">★★★★★</div><p class="tc-text">"La nutrition était le point manquant. Il a tout changé avec un plan simple."</p><div class="tc-author"><div class="tc-av g">T</div><div><div class="tc-name">Thomas P.</div><div class="tc-meta">+6 kg muscle · Nantes</div></div></div></div>
+    </div>
+    <div class="tc-track" aria-hidden="true">
+      <div class="tc-card"><div class="tc-stars">★★★★★</div><p class="tc-text">"Suivi constant, programme intelligent. J'ai enfin appris à manger correctement."</p><div class="tc-author"><div class="tc-av b">A</div><div><div class="tc-name">Amir S.</div><div class="tc-meta">−7 kg · Marseille</div></div></div></div>
+      <div class="tc-card"><div class="tc-stars">★★★★★</div><p class="tc-text">"Pas un programme générique, du 100% sur mesure. La différence se voit."</p><div class="tc-author"><div class="tc-av p">C</div><div><div class="tc-name">Clara M.</div><div class="tc-meta">Prise de masse · Lille</div></div></div></div>
+      <div class="tc-card"><div class="tc-stars">★★★★★</div><p class="tc-text">"4 mois avec Marcus = plus de résultats qu'en 2 ans en salle seul."</p><div class="tc-author"><div class="tc-av o">R</div><div><div class="tc-name">Romain L.</div><div class="tc-meta">−12 kg · Paris 15e</div></div></div></div>
+      <div class="tc-card"><div class="tc-stars">★★★★★</div><p class="tc-text">"Coaching à distance impeccable. Je suis à Montpellier, aucun problème."</p><div class="tc-author"><div class="tc-av g">N</div><div><div class="tc-name">Nadia K.</div><div class="tc-meta">−10 kg · Montpellier</div></div></div></div>
+      <div class="tc-card"><div class="tc-stars">★★★★★</div><p class="tc-text">"Il m'a redonné confiance en moi en dehors de la salle. Vrai coaching."</p><div class="tc-author"><div class="tc-av b">J</div><div><div class="tc-name">Julien F.</div><div class="tc-meta">Recompo · Lyon</div></div></div></div>
+      <div class="tc-card"><div class="tc-stars">★★★★★</div><p class="tc-text">"Plan clair dès la première semaine, résultats visibles au bout d'un mois."</p><div class="tc-author"><div class="tc-av p">M</div><div><div class="tc-name">Marie-Lou T.</div><div class="tc-meta">−6 kg · Toulouse</div></div></div></div>
+      <div class="tc-card"><div class="tc-stars">★★★★★</div><p class="tc-text">"Suivi constant, programme intelligent. J'ai enfin appris à manger correctement."</p><div class="tc-author"><div class="tc-av b">A</div><div><div class="tc-name">Amir S.</div><div class="tc-meta">−7 kg · Marseille</div></div></div></div>
+      <div class="tc-card"><div class="tc-stars">★★★★★</div><p class="tc-text">"Pas un programme générique, du 100% sur mesure. La différence se voit."</p><div class="tc-author"><div class="tc-av p">C</div><div><div class="tc-name">Clara M.</div><div class="tc-meta">Prise de masse · Lille</div></div></div></div>
+      <div class="tc-card"><div class="tc-stars">★★★★★</div><p class="tc-text">"4 mois avec Marcus = plus de résultats qu'en 2 ans en salle seul."</p><div class="tc-author"><div class="tc-av o">R</div><div><div class="tc-name">Romain L.</div><div class="tc-meta">−12 kg · Paris 15e</div></div></div></div>
+      <div class="tc-card"><div class="tc-stars">★★★★★</div><p class="tc-text">"Coaching à distance impeccable. Je suis à Montpellier, aucun problème."</p><div class="tc-author"><div class="tc-av g">N</div><div><div class="tc-name">Nadia K.</div><div class="tc-meta">−10 kg · Montpellier</div></div></div></div>
+      <div class="tc-card"><div class="tc-stars">★★★★★</div><p class="tc-text">"Il m'a redonné confiance en moi en dehors de la salle. Vrai coaching."</p><div class="tc-author"><div class="tc-av b">J</div><div><div class="tc-name">Julien F.</div><div class="tc-meta">Recompo · Lyon</div></div></div></div>
+      <div class="tc-card"><div class="tc-stars">★★★★★</div><p class="tc-text">"Plan clair dès la première semaine, résultats visibles au bout d'un mois."</p><div class="tc-author"><div class="tc-av p">M</div><div><div class="tc-name">Marie-Lou T.</div><div class="tc-meta">−6 kg · Toulouse</div></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-s" id="contact">
+  <div class="cta-grid"></div>
+  <div class="cta-halo"></div>
+  <div class="cta-inner">
+    <div class="cta-ey" data-r>Commencer maintenant</div>
+    <h2 class="cta-h2" data-r data-d="1">Construisons<br>ton programme<br>sur mesure.</h2>
+    <p style="color:rgba(255,255,255,.35);font-size:14px;margin-bottom:16px;margin-top:-24px" data-r data-d="1"><span style="color:var(--o);font-weight:600">3 places disponibles</span> ce mois-ci</p>
+    <a href="https://calendly.com" target="_blank" rel="noopener" class="btn-cta" data-r data-d="2">Réserver mon bilan gratuit</a>
+    <p style="color:rgba(255,255,255,.2);font-size:12px;margin-top:16px" data-r data-d="3">30 min · Sans engagement · 100% gratuit</p>
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <div class="f-row">
+    <div>
+      <div class="f-logo"><div class="f-logo-i">A</div><span class="f-logo-t">Atlas</span></div>
+      <p class="f-desc">Coaching sportif d'élite à Paris. Transformations réelles, résultats durables.</p>
+      <div class="f-social">
+        <a class="f-soc" href="#" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg></a>
+        <a class="f-soc" href="#" aria-label="TikTok"><svg viewBox="0 0 24 24"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a>
+        <a class="f-soc" href="#" aria-label="YouTube"><svg viewBox="0 0 24 24"><path d="M23.499 6.203a3.008 3.008 0 00-2.089-2.089c-1.87-.501-9.4-.501-9.4-.501s-7.509-.01-9.399.501A3.008 3.008 0 00.5 6.203a31.43 31.43 0 00-.5 5.8 31.43 31.43 0 00.501 5.8 3.008 3.008 0 002.088 2.088c1.868.502 9.4.502 9.4.502s7.509 0 9.399-.502a3.008 3.008 0 002.089-2.088 31.43 31.43 0 00.5-5.8 31.43 31.43 0 00-.478-5.8zM9.601 15.601V8.4l6.198 3.6z"/></svg></a>
+      </div>
+    </div>
+    <ul class="f-nav">
+      <li><a href="#about">About</a></li>
+      <li><a href="#process">Process</a></li>
+      <li><a href="#results">Résultats</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="#">Mentions légales</a></li>
+    </ul>
+  </div>
+  <div class="f-copy">© 2025 Atlas Coaching. Tous droits réservés.</div>
+</footer>
+
+<script>
+// CURSOR
+const cur = document.getElementById('cur');
+let mx=0,my=0;
+document.addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY;cur.style.left=mx+'px';cur.style.top=my+'px'});
+document.querySelectorAll('a,button,.ba-card,.philo,.tc-card,.stat').forEach(el=>{
+  el.addEventListener('mouseenter',()=>cur.classList.add('h'));
+  el.addEventListener('mouseleave',()=>cur.classList.remove('h'));
+});
+
+// NAV
+const nav=document.getElementById('nav');
+const hero=document.querySelector('.hero');
+new IntersectionObserver(e=>nav.classList.toggle('light',!e[0].isIntersecting),{threshold:.1}).observe(hero);
+
+// BURGER
+const burger=document.getElementById('burger');
+const drawer=document.getElementById('drawer');
+const openD=()=>{burger.classList.add('open');drawer.classList.add('open');drawer.setAttribute('aria-hidden','false');burger.setAttribute('aria-expanded','true');document.body.style.overflow='hidden'};
+const closeD=()=>{burger.classList.remove('open');drawer.classList.remove('open');drawer.setAttribute('aria-hidden','true');burger.setAttribute('aria-expanded','false');document.body.style.overflow=''};
+burger.addEventListener('click',()=>burger.classList.contains('open')?closeD():openD());
+document.querySelectorAll('.dl').forEach(l=>l.addEventListener('click',closeD));
+
+// REVEAL
+const ro=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('vis');ro.unobserve(e.target)}})},{threshold:.1,rootMargin:'0px 0px -32px 0px'});
+document.querySelectorAll('[data-r]').forEach(el=>ro.observe(el));
+
+// STAT COUNTER
+function countUp(el){const t=+el.dataset.t;let c=0,s=t/55;const ti=setInterval(()=>{c=Math.min(c+s,t);el.textContent=Math.floor(c);if(c>=t)clearInterval(ti)},16)}
+new IntersectionObserver(e=>{if(e[0].isIntersecting){document.querySelectorAll('.cnt').forEach(countUp);e[0].target.__obs.disconnect()}},{threshold:.3}).observe(Object.assign(document.querySelector('.stats'),{__obs:new IntersectionObserver(()=>{})}));
+// simpler counter trigger
+const sObs=new IntersectionObserver(e=>{if(e[0].isIntersecting){document.querySelectorAll('.cnt').forEach(countUp);sObs.disconnect()}},{threshold:.3});
+const statsEl=document.querySelector('.stats');if(statsEl)sObs.observe(statsEl);
+
+// MAGNETIC BTNS
+document.querySelectorAll('.btn-o,.btn-cta').forEach(btn=>{
+  btn.addEventListener('mousemove',e=>{const r=btn.getBoundingClientRect();btn.style.transform=`translate(${(e.clientX-r.left-r.width/2)*.12}px,${(e.clientY-r.top-r.height/2)*.12}px) translateY(-1px)`});
+  btn.addEventListener('mouseleave',()=>btn.style.transform='');
+});
+
+// STICKY CTA — show after scrolling past hero
+const stickyCTA = document.getElementById('sticky-cta');
+if (stickyCTA) {
+  new IntersectionObserver(e => {
+    stickyCTA.style.display = e[0].isIntersecting ? 'none' : '';
+  }, {threshold: 0}).observe(document.querySelector('.hero'));
+}
+</script>
+
+<!-- STICKY MOBILE CTA -->
+<div class="sticky-cta" id="sticky-cta" aria-label="Réserver un appel">
+  <div class="sticky-cta-text">
+    <strong>Bilan gratuit offert</strong>
+    30 min · Sans engagement
+  </div>
+  <a href="#contact">Réserver →</a>
+</div>
+</body>
+</html>
